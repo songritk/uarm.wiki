@@ -1,17 +1,21 @@
 Welcome to the uarm wiki!
 Firmata บน Python
 ==Firmata uARM PIN==
+'x:y:z' x: 
+x = Digital(d), Analog(a) <br>
+y = PIN number (0..N) <br>
+z = Output(o), Input(i), PWM(p), Servo(s) <br>
 {| class="wikitable"
 |+Firmata uARM PIN
 |-
 |PIN
-|Type
+|Type(Digital/Analog)
 |Description
 |Example
 |-
 |4
-|
-|
+|D
+| 
 |
 |-
 |6
@@ -60,6 +64,7 @@ Firmata บน Python
 |
 |-
 |17
+|
 |
 |
 |-
