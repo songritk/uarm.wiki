@@ -1,5 +1,12 @@
 Welcome to the uarm wiki!
 Firmata บน Python
+==udev==
+* /etc/udev/rules.d/50-UARM.rules
+<source lang="bash">
+SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="A600CRGK", SYMLINK+="ttyUARM"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="A600CQZ6", SYMLINK+="ttyUARM_W"
+</source>
+
 ==Firmata uARM PIN==
 'x:y:z' <br>
 x = Digital(d), Analog(a) <br>
