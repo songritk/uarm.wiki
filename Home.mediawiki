@@ -5,6 +5,12 @@ Firmata บน Python
 x = Digital(d), Analog(a) <br>
 y = PIN number (0..N) <br>
 z = Output(o), Input(i), PWM(p), Servo(s) <br>
+ตัวอย่าง 
+<source lang='python'>
+pin10 = board.get_pin('d:10:s')
+</source>
+กำหนด pin10 เป็นชนิด digital เลขpin10 ชนิด servo
+
 {| class="wikitable"
 |+Firmata uARM PIN
 |-
