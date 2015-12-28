@@ -1,5 +1,9 @@
 Welcome to the uarm wiki!
-Firmata บน Python
+Firmata บน Python 
+== System Overview==
+ใช้ Raspberry PI2 Model B(RPi) ควบคุม uARM ผ่านทางเฟรมเวิร์ค firmata 
+มี USB joystick แบบใช้ในเกมส์ Play Station 2 เชื่อม RPi 
+
 ==udev==
 * /etc/udev/rules.d/50-UARM.rules
 <source lang="bash">
