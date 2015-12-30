@@ -1,9 +1,21 @@
 Welcome to the uarm wiki!
-Firmata บน Python 
+==Instal Raspbian==
+Download https://www.raspberrypi.org/downloads/raspbian/ 
+หลังติดตั้ง ใช้ raspi-config ขยายพื้นที่จาก 4GB เป็นเต็มขนาดของ SDCard
+
 == System Overview==
 ใช้ Raspberry PI2 Model B(RPi) ควบคุม uARM ผ่านทางเฟรมเวิร์ค firmata 
 มี USB joystick แบบใช้ในเกมส์ Play Station 2 เชื่อม RPi 
+== Install dependence==
+<source lang="bash">
+sudo apt-get install git cmake python-pyfirmata
+</source>
 
+* python 
+<source lang="bash">
+sudo pip install pyfirmata
+sudo pip install pygames
+</source>
 ==udev==
 * /etc/udev/rules.d/50-UARM.rules
 <source lang="bash">
