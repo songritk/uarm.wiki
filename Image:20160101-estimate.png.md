@@ -1,0 +1,1 @@
+![Analog Servo Measurement](https://goo.gl/photos/rnxTxWmhXi5vdwrG9)
