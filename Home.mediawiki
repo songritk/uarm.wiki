@@ -1,6 +1,7 @@
 Welcome to the uarm wiki!
-==Instal Raspbian==
-Download https://www.raspberrypi.org/downloads/raspbian/ 
+==Install Raspbian==
+Download https://www.raspberrypi.org/downloads/raspbian/. แนะนำใช้ RASPBIAN WHEEZY ไม่พบปัญหาเขียนไฟล์ผิดพลาด 
+
 หลังติดตั้ง ใช้ raspi-config ขยายพื้นที่จาก 4GB เป็นเต็มขนาดของ SDCard
 
 == System Overview==
