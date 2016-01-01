@@ -1,2 +1,2 @@
-==Estimation==
+==An Estimation Algorithm==
 [[Image:20160101-estimate.png]]
