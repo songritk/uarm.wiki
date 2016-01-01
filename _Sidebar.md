@@ -1,0 +1,1 @@
+![Analog measurement](https://goo.gl/photos/rnxTxWmhXi5vdwrG9)
