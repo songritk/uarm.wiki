@@ -54,28 +54,28 @@ pin10 = board.get_pin('d:10:s')
 |
 |-
 |9
-|
-|
+|Digital
+|Gripper
 |
 |-
 |10
-|
-|
+|Servo
+|Pump หมุน (End servo)
 |
 |-
 |11
-|
-|
+|Servo
+|Base Servo
 |
 |-
 |12
-|
-|
+|Servo
+|Right Servo
 |
 |-
 |13
-|
-|
+|Servo
+|Left Servo
 |
 |-
 |14
