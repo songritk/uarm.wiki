@@ -60,22 +60,22 @@ pin10 = board.get_pin('d:10:s')
 |-
 |10
 |Servo
-|Pump หมุน (End servo)
+|Pump หมุน(4) (End servo)
 |
 |-
 |11
 |Servo
-|Base Servo
+|Base Servo(1)
 |
 |-
 |12
 |Servo
-|Right Servo
+|Right Servo(3)
 |
 |-
 |13
 |Servo
-|Left Servo
+|Left Servo(2)
 |
 |-
 |14
