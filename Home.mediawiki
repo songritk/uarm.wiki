@@ -65,12 +65,12 @@ pin10 = board.get_pin('d:10:s')
 |-
 |11
 |Servo
-|Base Servo(1)
+|Right Servo(1)
 |
 |-
 |12
 |Servo
-|Right Servo(3)
+|Based Servo(3)
 |
 |-
 |13
