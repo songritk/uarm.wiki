@@ -75,7 +75,7 @@ pin10 = board.get_pin('d:10:s')
 |-
 |9
 |Digital
-|LED2
+|Servo Gripper
 |
 |-
 |10
