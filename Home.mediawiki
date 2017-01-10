@@ -43,19 +43,39 @@ pin10 = board.get_pin('d:10:s')
 |Description
 |Example
 |-
-|4
+|2
 |D
+|Touch suction's sensor 
+|d:3:i
+|-
+|3
+|D
+|Beep 
+|d:3:o
+|-
+|4
+|
 | 
 |
 |-
+|5
+|D
+|Release suction
+|d:5:o
+|-
 |6
-|
-|
+|D
+|Enable suction
+|d:6:o
+|-
+|8
+|Digital
+|LED1
 |
 |-
 |9
 |Digital
-|Gripper
+|LED2
 |
 |-
 |10
